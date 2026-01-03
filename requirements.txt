@@ -1,0 +1,4 @@
+cryptography
+Pillow
+numpy
+lz4
