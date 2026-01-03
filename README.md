@@ -104,7 +104,3 @@ python Extract_security.py
 ## 📄 License
 
 This project is developed for **Educational and Research Purposes**.
-
-```
-
-```
